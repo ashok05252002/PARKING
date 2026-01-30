@@ -36,7 +36,7 @@ const ForgotPasswordPage = () => {
         <div className="flex flex-col items-center">
           <img
             src={logo}
-            alt="Pro-Parking Logo"
+            alt="LOTGRID Systems Logo"
             className="w-24 h-auto mb-4"
           />
           <h2 className="text-xl font-bold text-center text-gray-800">
@@ -96,7 +96,7 @@ const ForgotPasswordPage = () => {
         </div>
 
         <p className="mt-8 text-xs text-center text-gray-500">
-          &copy; {new Date().getFullYear()} Pro-Parking.
+          &copy; {new Date().getFullYear()} LOTGRID Systems.
         </p>
       </div>
     </div>

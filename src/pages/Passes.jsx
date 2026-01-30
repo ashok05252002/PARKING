@@ -373,14 +373,14 @@ const Passes = () => {
                 <div className="flex flex-col md:flex-row items-center">
                   <div className="mb-4 md:mb-0 md:mr-6">
                     <div className="bg-white p-3 border border-gray-200 rounded-md">
-                      <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=PRO-PARKING-STAFF-PASS" alt="QR Code" className="w-28 h-28" />
+                      <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=LOTGRID-STAFF-PASS" alt="QR Code" className="w-28 h-28" />
                     </div>
                   </div>
                   <div className="flex-1">
                     <div className="text-center md:text-left mb-4">
                       <div className="flex items-center justify-center md:justify-start mb-2">
-                        <img src={logo} alt="Pro-Parking Logo" className="w-10 h-auto mr-2" />
-                        <h2 className="text-xl font-bold text-primary-blue">Pro-Parking Staff Pass</h2>
+                        <img src={logo} alt="LOTGRID Systems Logo" className="w-10 h-auto mr-2" />
+                        <h2 className="text-xl font-bold text-primary-blue">LOTGRID Systems Staff Pass</h2>
                       </div>
                       <div className="flex items-center justify-center md:justify-start space-x-2">
                         <p className={`text-sm font-medium ${getValidityStatusClass(selectedStaffPass.validUntil)}`}>{getValidityStatusText(selectedStaffPass.validUntil)}</p>

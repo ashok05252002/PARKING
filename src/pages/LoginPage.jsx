@@ -32,11 +32,11 @@ const LoginPage = ({ onLogin }) => {
         <div className="flex flex-col items-center">
           <img
             src={logo}
-            alt="Pro-Parking Logo"
+            alt="LOTGRID Systems Logo"
             className="w-32 h-auto mb-6"
           />
           <h2 className="text-2xl font-bold text-center text-gray-800">
-            Pro-Parking
+            LOTGRID Systems
           </h2>
           <p className="mt-2 text-sm text-center text-gray-600">
             Admin Panel - Please sign in
@@ -103,7 +103,7 @@ const LoginPage = ({ onLogin }) => {
           </div>
         </form>
         <p className="mt-4 text-xs text-center text-gray-500">
-          &copy; {new Date().getFullYear()} Pro-Parking. All rights reserved.
+          &copy; {new Date().getFullYear()} LOTGRID Systems. All rights reserved.
         </p>
       </div>
     </div>

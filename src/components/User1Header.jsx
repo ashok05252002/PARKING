@@ -31,7 +31,7 @@ const User1Header = ({ onLogout }) => {
           <div className="flex items-center">
             <img
               src={logo}
-              alt="Pro-Parking Logo"
+              alt="LOTGRID Systems Logo"
               className="w-8 h-auto mr-3"
             />
             <div className="flex items-center text-primary-blue">

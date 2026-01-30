@@ -141,7 +141,7 @@ const DoctorPassViewer = () => {
                   <div className="mb-4 md:mb-0 md:mr-6">
                     <div className="bg-white p-3 border border-gray-200 rounded-md">
                       <img
-                        src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=PRO-PARKING-DOCTOR-PASS"
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=LOTGRID-DOCTOR-PASS"
                         alt="QR Code"
                         className="w-28 h-28"
                       />

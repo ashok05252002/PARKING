@@ -95,7 +95,7 @@ export const DataProvider = ({ children }) => {
             name: 'Life Line Admin',
             email: 'admin@lifeline.com',
             phone: '(555) 123-4567',
-            organization: 'Pro-Parking System',
+            organization: 'LOTGRID Systems',
             position: 'Parking Administrator'
         };
     });

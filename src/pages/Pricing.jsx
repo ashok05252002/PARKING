@@ -137,10 +137,10 @@ const Pricing = () => {
         <div className="text-center mb-2">
           <img
             src={logo}
-            alt="Pro-Parking Logo"
+            alt="LOTGRID Systems Logo"
             className="w-16 h-auto mx-auto mb-1"
           />
-          <p className="font-bold">PRO-PARKING</p>
+          <p className="font-bold">LOTGRID SYSTEMS</p>
           <p>Salalah, USA</p>
         </div>
         <hr className="border-dashed border-black my-1" />

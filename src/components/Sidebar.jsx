@@ -59,10 +59,10 @@ const Sidebar = ({ onLogout, notifications, onMarkAsRead, onMarkAllAsRead, onCle
           <div className="flex items-center space-x-3">
             <img
               src={logo}
-              alt="Pro-Parking Logo"
+              alt="LOTGRID Systems Logo"
               className="w-16 h-auto"
             />
-            <h1 className="text-lg font-bold text-primary-blue">Pro - Parking</h1>
+            <h1 className="text-lg font-bold text-primary-blue">LOTGRID Systems</h1>
           </div>
           <button
             onClick={() => setShowNotificationModal(true)}
@@ -104,7 +104,7 @@ const Sidebar = ({ onLogout, notifications, onMarkAsRead, onMarkAllAsRead, onCle
             <span>Logout</span>
           </button>
           <p className="mt-4 text-xs text-gray-500 text-center">
-            &copy; {new Date().getFullYear()} Pro-Parking
+            &copy; {new Date().getFullYear()} LOTGRID Systems
           </p>
         </div>
       </div>
